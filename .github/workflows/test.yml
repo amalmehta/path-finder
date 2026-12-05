@@ -1,0 +1,36 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # The oldest Node the package allows (once needed for node:sqlite, which
+        # is there without a flag from 22.13), and the one it is developed on.
+        node: ["22.13", 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+        env:
+          # No test may reach the real API or a real keychain.
+          ANTHROPIC_API_KEY: ""
+          PATH_FINDER_NO_KEYCHAIN: "1"
+      # The page in a real browser engine: Electron, hidden, under a virtual display.
+      - run: xvfb-run -a npm run e2e
+        env:
+          ELECTRON_DISABLE_SANDBOX: "1"
+      - run: npm audit --omit=dev --audit-level=high

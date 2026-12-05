@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <script src="/boot.js"></script>
+  <title>Path Finder</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="splash"><div class="splash-word">Path Finder</div></div>
+
+  <header class="top">
+    <div class="brand">Path Finder</div>
+    <!-- Along the top on a wide screen; on a phone, a tab bar along the bottom. -->
+    <nav>
+      <button data-view="describe" aria-current="true"><svg class="nav-ico" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 13.2l.8-3.3 7.3-7.3 2.5 2.5-7.3 7.3z"/><path d="M9.6 4.1l2.5 2.5"/></svg><span class="nav-label">Describe</span></button>
+      <button data-view="feed"><svg class="nav-ico" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M10.6 5.4l-1.5 3.7-3.7 1.5 1.5-3.7z"/></svg><span class="nav-label">Feed</span></button>
+      <button data-view="map"><svg class="nav-ico" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 4.2l4-1.7 4 1.7 4-1.7v9.3l-4 1.7-4-1.7-4 1.7z"/><path d="M6 2.5v9.3M10 4.2v9.3"/></svg><span class="nav-label">Map</span></button>
+      <button data-view="trips"><svg class="nav-ico" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2" y="5" width="12" height="8.5" rx="1.5"/><path d="M5.5 5V3.5a1 1 0 011-1h3a1 1 0 011 1V5"/></svg><span class="nav-label">Trips</span></button>
+      <button data-view="profile"><svg class="nav-ico" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="5.5" r="2.7"/><path d="M2.8 14c.6-2.7 2.7-4.3 5.2-4.3s4.6 1.6 5.2 4.3"/></svg><span class="nav-label">You</span></button>
+      <button data-view="taste" hidden><svg class="nav-ico" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 13.5S2.5 10.3 2.5 6.3A2.8 2.8 0 018 5a2.8 2.8 0 015.5 1.3c0 4-5.5 7.2-5.5 7.2z"/></svg><span class="nav-label">Taste</span></button>
+      <button data-view="settings" hidden><svg class="nav-ico" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/><circle cx="5.5" cy="4.5" r="1.4" fill="var(--bg)"/><circle cx="10.5" cy="8" r="1.4" fill="var(--bg)"/><circle cx="6.5" cy="11.5" r="1.4" fill="var(--bg)"/></svg><span class="nav-label">Settings</span></button>
+    </nav>
+    <!-- Without an API key, said once, here, rather than on every screen and card. -->
+    <button id="offline-chip" class="offline-chip" type="button" title="No API key: add one in Settings" aria-label="Offline. Add an API key in Settings" hidden>Offline</button>
+    <button id="find-open" class="find-open" type="button" aria-label="Search everything">
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" />
+      </svg>
+      <kbd>/</kbd>
+    </button>
+  </header>
+
+  <main>
+    <!-- TASTE / ONBOARDING -->
+    <section class="view" id="view-taste">
+      <div id="taste-body"></div>
+    </section>
+
+    <!-- FEED -->
+    <section class="view" id="view-feed">
+      <h1>Where you should go</h1>
+      <p class="lede" id="feed-lede">Picked for your taste.</p>
+      <div id="feed-banner"></div>
+      <div id="feed-today"></div>
+      <div id="feed-later"></div>
+      <div class="row" style="margin:20px 0 26px">
+        <input type="text" id="feed-lens" aria-label="Steer the next batch" placeholder="Steer the next batch: &quot;somewhere cold&quot;, &quot;March&quot;" style="flex:1;min-width:240px" />
+        <button class="btn ghost" id="feed-more">More places</button>
+      </div>
+      <div id="feed-list"></div>
+      <div id="feed-status"></div>
+    </section>
+
+    <!-- DESCRIBE -->
+    <section class="view active" id="view-describe">
+      <h1>Where to next?</h1>
+      <textarea id="d-text" class="describe-box" aria-label="Describe your trip" aria-describedby="d-parts"
+        placeholder="Somewhere quiet, ten days, lots of walking…"></textarea>
+      <!-- Nothing but the question until there is something written: the button,
+           its one option and what the brief still leaves out fade in then, in
+           space already kept for them, so nothing below moves. -->
+      <div class="describe-more" id="d-more">
+        <div class="brief-parts" id="d-parts" aria-live="polite"></div>
+        <!-- Both labels sit in the button at once, so it never changes width
+             when the box is ticked. -->
+        <div class="describe-act">
+          <button class="btn describe-go" id="d-go">
+            <span data-for="plan">Write the plan</span><span data-for="ask">Interview me</span>
+            <kbd class="describe-key" id="d-key">⌘↵</kbd>
+          </button>
+          <label class="check describe-ask">
+            <input type="checkbox" id="d-ask" />
+            <span>Interview me first</span>
+          </label>
+        </div>
+        <p class="describe-status" id="d-status" aria-live="polite"></p>
+      </div>
+      <div id="describe-working"></div>
+      <div id="describe-banner"></div>
+      <!-- Somewhere real to start from: places from the feed, a picture and a name. -->
+      <div id="describe-starts"></div>
+      <!-- A plan already written elsewhere, brought in as it is. -->
+      <div id="describe-import"></div>
+      <div id="first-run"></div>
+    </section>
+
+    <!-- MAP -->
+    <section class="view" id="view-map">
+      <div class="map-head">
+        <h1>Map</h1>
+        <!-- Only until there are pins: after that you know how. -->
+        <p class="muted" id="map-hint">Click the map to drop a pin, or drop a photo on it to place where it was taken.</p>
+      </div>
+      <div id="map-banner"></div>
+      <div class="map-frame" tabindex="0" role="application"
+           aria-label="Map. Press the bracket keys to step through your pins, Return to open one.">
+        <div id="map" class="map"></div>
+        <div id="map-legend" class="map-legend" hidden></div>
+        <button id="map-fit" class="map-fit" type="button" title="Show everything" aria-label="Show everything">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" />
+          </svg>
+        </button>
+      </div>
+      <div id="map-photo" class="map-photo" hidden></div>
+      <!-- Everything you can do with the map besides look at it, in one place,
+           folded until asked for. Its contents are redrawn; the fold stays as you left it. -->
+      <details id="map-tools" class="map-tools">
+        <summary>Map tools <span class="muted">· find places, read your map, events, what to book next</span></summary>
+        <div id="map-ask" class="map-ask"></div>
+        <div id="map-insight" class="map-insight"></div>
+        <div id="map-side" class="map-side"></div>
+      </details>
+    </section>
+
+    <!-- TRIPS -->
+    <section class="view" id="view-trips">
+      <h1>Trips</h1>
+      <p class="lede">Your planned and taken trips.</p>
+      <div id="trips-list" style="margin-top:26px"></div>
+    </section>
+
+    <!-- SINGLE TRIP (interview + itinerary) -->
+    <section class="view" id="view-trip">
+      <div id="trip-body"></div>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="view" id="view-profile">
+      <h1>Your travel profile</h1>
+      <div id="profile-body"></div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section class="view" id="view-settings">
+      <h1>Settings</h1>
+      <div id="settings-body"></div>
+    </section>
+  </main>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/vendor/topojson-client/topojson-client.min.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

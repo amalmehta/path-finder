@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Jot down a place</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+  <!-- Quick capture: a place to go, put on the bucket list without opening the app. -->
+</head>
+<body class="capture">
+  <form id="capture" class="capture-form">
+    <label for="what" class="capture-label">Somewhere you'd like to go</label>
+    <input id="what" type="text" autocomplete="off" placeholder="Lofoten in winter, or Kyoto — the moss gardens" required>
+    <div class="capture-row">
+      <button type="submit" class="btn small">Add to bucket list</button>
+      <span id="said" class="muted" aria-live="polite"></span>
+    </div>
+  </form>
+  <script type="module" src="/capture.js"></script>
+</body>
+</html>

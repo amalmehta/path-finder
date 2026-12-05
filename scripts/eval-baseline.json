@@ -1,0 +1,56 @@
+{
+  "at": "2026-10-26T20:06:20.281Z",
+  "results": [
+    {
+      "id": "faroes-shoestring",
+      "checks": {
+        "the place asked for": true,
+        "the length asked for": true,
+        "every day filled": true,
+        "basecamps on the map": true,
+        "basecamps where the place is": true,
+        "the budget asked for": true,
+        "facts checked, with sources": true,
+        "says what it assumed": true
+      },
+      "passed": 8,
+      "of": 8,
+      "secs": 248,
+      "destination": "Faroe Islands"
+    },
+    {
+      "id": "kyoto-autumn",
+      "checks": {
+        "the place asked for": true,
+        "the length asked for": true,
+        "every day filled": true,
+        "basecamps on the map": true,
+        "basecamps where the place is": true,
+        "the budget asked for": true,
+        "facts checked, with sources": true,
+        "says what it assumed": true
+      },
+      "passed": 8,
+      "of": 8,
+      "secs": 200,
+      "destination": "Kyoto, Japan"
+    },
+    {
+      "id": "open-brief",
+      "checks": {
+        "the place asked for": true,
+        "the length asked for": true,
+        "every day filled": true,
+        "basecamps on the map": true,
+        "basecamps where the place is": true,
+        "the budget asked for": true,
+        "facts checked, with sources": true,
+        "says what it assumed": true
+      },
+      "passed": 8,
+      "of": 8,
+      "secs": 214,
+      "destination": "Kerala, India (Fort Kochi to Varkala)"
+    }
+  ]
+}

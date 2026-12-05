@@ -1,0 +1,21 @@
+{
+  // Type-checks the JavaScript as it is - no build step, nothing emitted. It
+  // catches what the tests can't reach: a misspelt property, a function
+  // called with the wrong arguments, a null that isn't handled.
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "target": "es2023",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "lib": ["es2023", "dom", "dom.iterable"],
+    "types": ["node"],
+    "strict": false,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  // The front end too: after app.js was split into modules, a name one module
+  // forgets to import is a compile error here rather than a blank screen.
+  "include": ["server/**/*.js", "scripts/**/*.mjs", "public/*.js", "public/*.d.ts"]
+}

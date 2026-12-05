@@ -1,0 +1,609 @@
+{
+ "version": 1,
+ "createdAt": "2026-11-01T09:00:00.000Z",
+ "settings": {
+  "apiKey": null
+ },
+ "sample": true,
+ "profile": {
+  "taste": {
+   "music": [
+    "Sigur Rós",
+    "Nils Frahm",
+    "Hania Rani"
+   ],
+   "film": [
+    "Paterson",
+    "Perfect Days",
+    "Leave No Trace"
+   ],
+   "books": [
+    "The Peregrine",
+    "H is for Hawk",
+    "Pond"
+   ],
+   "activities": [
+    "Long walks with no destination",
+    "Sea swimming in cold water",
+    "Writing in the mornings"
+   ],
+   "places": [
+    "The west coast of Ireland",
+    "Hokkaido in winter"
+   ],
+   "notes": "Small places, early starts, weather. I'd rather go back somewhere than tick a new one off."
+  },
+  "derived": {
+   "travelerType": "Slow walker of edges",
+   "summary": "A sample traveller who goes to the margins of places, early, and stays put.",
+   "axes": [
+    {
+     "key": "pace",
+     "label": "Pace",
+     "lowLabel": "Slow",
+     "highLabel": "Packed",
+     "score": 18,
+     "read": "Days built around one walk."
+    },
+    {
+     "key": "solitude",
+     "label": "Company",
+     "lowLabel": "Alone",
+     "highLabel": "Crowds",
+     "score": 15,
+     "read": "The quieter the better."
+    },
+    {
+     "key": "comfort",
+     "label": "Comfort",
+     "lowLabel": "Rough",
+     "highLabel": "Polished",
+     "score": 45,
+     "read": "A good bed, nothing grand."
+    }
+   ],
+   "signatureMoves": [
+    "Start before anyone else",
+    "One base, walked out from"
+   ],
+   "avoid": [
+    "Day-trip circuits",
+    "Cities at midday"
+   ]
+  },
+  "derivedAt": "2026-11-01T09:00:00.000Z"
+ },
+ "feed": {
+  "cards": [
+   {
+    "slug": "westfjords-iceland",
+    "name": "The Westfjords",
+    "country": "Iceland",
+    "region": "Europe",
+    "lat": 65.8,
+    "lng": -22.6,
+    "oneLiner": "Iceland with the tour buses taken away.",
+    "whyYou": "Cold, empty and walked, like everything you've loved.",
+    "tasteHooks": [],
+    "vibeTags": [
+     "remote",
+     "coast"
+    ],
+    "bestMonths": [
+     "June",
+     "July"
+    ],
+    "idealLength": "7 days",
+    "budgetBand": "splurge",
+    "pitchAngle": "",
+    "signatureDay": "A fjord walk with no one on it.",
+    "offline": true,
+    "at": "2026-11-01T09:00:00.000Z"
+   },
+   {
+    "slug": "outer-hebrides",
+    "name": "The Outer Hebrides",
+    "country": "Scotland",
+    "region": "Europe",
+    "lat": 57.76,
+    "lng": -7.02,
+    "oneLiner": "White sand, cold water, Gaelic on the radio.",
+    "whyYou": "Sea swimming that means it.",
+    "tasteHooks": [],
+    "vibeTags": [
+     "islands"
+    ],
+    "bestMonths": [
+     "May",
+     "September"
+    ],
+    "idealLength": "6 days",
+    "budgetBand": "moderate",
+    "pitchAngle": "",
+    "signatureDay": "A swim at Luskentyre before breakfast.",
+    "offline": true,
+    "at": "2026-11-01T09:00:00.000Z"
+   },
+   {
+    "slug": "shiretoko",
+    "name": "Shiretoko",
+    "country": "Japan",
+    "region": "Asia",
+    "lat": 44.07,
+    "lng": 145.12,
+    "oneLiner": "The end of Hokkaido, where the sea ice arrives.",
+    "whyYou": "You named Hokkaido in winter.",
+    "tasteHooks": [],
+    "vibeTags": [
+     "winter"
+    ],
+    "bestMonths": [
+     "February"
+    ],
+    "idealLength": "5 days",
+    "budgetBand": "moderate",
+    "pitchAngle": "",
+    "signatureDay": "Walking out onto the drift ice.",
+    "offline": true,
+    "at": "2026-11-01T09:00:00.000Z"
+   }
+  ],
+  "seen": [
+   "westfjords-iceland",
+   "outer-hebrides",
+   "shiretoko"
+  ],
+  "daily": null
+ },
+ "signals": [
+  {
+   "slug": "outer-hebrides",
+   "action": "saved",
+   "at": "2026-11-01T09:00:00.000Z"
+  }
+ ],
+ "trips": [
+  {
+   "id": "sample-faroes",
+   "destination": "Suðuroy, Faroe Islands",
+   "slug": null,
+   "card": null,
+   "source": "description",
+   "description": "Somewhere I can't be reached for four days, walking and weather.",
+   "status": "planned",
+   "round": 2,
+   "qa": [
+    {
+     "id": "q1",
+     "prompt": "What does unreachable mean to you?",
+     "answer": "No signal, no plans after noon."
+    }
+   ],
+   "itinerary": {
+    "brief": {
+     "mustGetRight": "Four days out of reach, not four days of sights.",
+     "tensions": [
+      "Quiet and June pull apart: the bases are the small villages, not Tórshavn."
+     ],
+     "notThis": "Tórshavn, the waterfall at Gásadalur and a boat to Mykines, back by dinner."
+    },
+    "title": "Four Days Out of Reach",
+    "destination": "Suðuroy, Faroe Islands",
+    "headline": "One southern island, one guesthouse, the ferry as the only way in.",
+    "premise": "This is the sample traveller's trip: they asked for somewhere they could not be reached, with walking and weather and very little else.",
+    "tripLength": 4,
+    "season": "Mid June",
+    "assumptions": [
+     "Assumed they travel alone.",
+     "Assumed a hire car from Vágar airport."
+    ],
+    "basecamps": [
+     {
+      "name": "Hvalba",
+      "lat": 61.6,
+      "lng": -6.95,
+      "nights": 3,
+      "whyHere": "The north of the island, a short walk from the cliffs and nowhere near a day-trip route.",
+      "lodgingStyle": "A guesthouse, about 110 EUR a night"
+     }
+    ],
+    "days": [
+     {
+      "day": 1,
+      "theme": "The ferry south",
+      "morning": {
+       "title": "Smyril from Tórshavn",
+       "detail": "Two hours across open water; stand at the stern."
+      },
+      "afternoon": {
+       "title": "Into Hvalba",
+       "detail": "Check in, walk the harbour, nothing else."
+      },
+      "evening": {
+       "title": "First light that won't end",
+       "detail": "It barely gets dark in June. Sit out with it."
+      },
+      "meal": {
+       "title": "Fish soup at the guesthouse",
+       "detail": "Whatever came in that morning."
+      },
+      "backup": "If the crossing is cancelled, a night in Tórshavn and the morning boat.",
+      "budgetNote": "60 EUR"
+     },
+     {
+      "day": 2,
+      "theme": "Cliffs to the west",
+      "morning": {
+       "title": "Walk to Beinisvørð",
+       "detail": "The highest sea cliff on the island; go before the fog comes up."
+      },
+      "afternoon": {
+       "title": "Down to Lopra",
+       "detail": "An easy descent to a village of twelve houses."
+      },
+      "evening": {
+       "title": "Back by the coast road",
+       "detail": "Sheep, wind, the sea on one side."
+      },
+      "meal": {
+       "title": "Packed lunch, then dinner in",
+       "detail": "Order the lunch the night before."
+      },
+      "backup": "In fog, the old church at Hov and the stone museum.",
+      "budgetNote": "40 EUR"
+     },
+     {
+      "day": 3,
+      "theme": "Nothing on purpose",
+      "morning": {
+       "title": "A long breakfast",
+       "detail": "No plan until noon."
+      },
+      "afternoon": {
+       "title": "The tunnel walk to Sandvík",
+       "detail": "Through the hill on foot, out to a bay facing west."
+      },
+      "evening": {
+       "title": "Write",
+       "detail": "The point of the trip."
+      },
+      "meal": {
+       "title": "Dried lamb, rye bread",
+       "detail": "A local plate the guesthouse keeps."
+      },
+      "backup": "Rain: stay in, it's what the day is for.",
+      "budgetNote": "30 EUR"
+     },
+     {
+      "day": 4,
+      "theme": "Back north",
+      "morning": {
+       "title": "The first ferry",
+       "detail": "Leave early; the car queue fills."
+      },
+      "afternoon": {
+       "title": "Kirkjubøur on the way",
+       "detail": "Ruins of a cathedral never finished."
+      },
+      "evening": {
+       "title": "Fly out",
+       "detail": "Vágar, the last flight of the day."
+      },
+      "meal": {
+       "title": "Airport sandwich",
+       "detail": "Accept it."
+      },
+      "backup": "Missed ferry: the late boat still makes the evening flight.",
+      "budgetNote": "70 EUR"
+     }
+    ],
+    "bookNow": [
+     {
+      "item": "Car hire from Vágar",
+      "whenToBook": "3 months ahead",
+      "note": "Few cars and they go by spring.",
+      "kind": "booking"
+     },
+     {
+      "item": "Guesthouse in Hvalba",
+      "whenToBook": "4 months ahead",
+      "note": "Three rooms.",
+      "kind": "booking"
+     },
+     {
+      "item": "Car space on the Smyril",
+      "whenToBook": "2 weeks ahead",
+      "note": "Foot passengers needn't book.",
+      "kind": "booking"
+     }
+    ],
+    "budget": {
+     "band": "moderate",
+     "perDay": "About 130 EUR a day, excluding flights",
+     "total": "About 900 EUR all in",
+     "breakdown": [
+      "Lodging - 330 EUR - three nights in Hvalba",
+      "Car - 240 EUR - four days",
+      "Ferry - 60 EUR - return with car"
+     ]
+    },
+    "packing": [
+     "Waterproof trousers, not just a jacket",
+     "A hat that stays on in wind",
+     "Paper map of Suðuroy",
+     "Eye mask for the light nights"
+    ],
+    "pacingNote": "Gentle. Drop day three's walk if the first two were enough.",
+    "learnings": [],
+    "constraints": {}
+   },
+   "createdAt": "2026-11-01T09:00:00.000Z",
+   "plannedAt": "2026-11-01T09:00:00.000Z",
+   "itineraryBuiltAt": "2026-11-01T09:00:00.000Z",
+   "photos": [],
+   "archivedAt": null,
+   "share": null
+  },
+  {
+   "id": "sample-kyoto",
+   "destination": "Kyoto, Japan",
+   "slug": null,
+   "card": null,
+   "source": "description",
+   "description": "Kyoto in November but without the crowds.",
+   "status": "planned",
+   "round": 2,
+   "qa": [
+    {
+     "id": "q1",
+     "prompt": "Early starts?",
+     "answer": "Happily."
+    }
+   ],
+   "itinerary": {
+    "brief": {
+     "mustGetRight": "Kyoto in November without the crowds the season brings.",
+     "tensions": [
+      "Autumn colour and quiet pull apart: early mornings and the north of the city."
+     ],
+     "notThis": "Kinkaku-ji at noon and a queue at Fushimi Inari."
+    },
+    "title": "Kyoto Before Eight",
+    "destination": "Kyoto, Japan",
+    "headline": "Three autumn days lived early, in the quiet north of the city.",
+    "premise": "The sample traveller wanted the leaves without the people; the plan works by starting before anyone else.",
+    "tripLength": 3,
+    "season": "Late November",
+    "assumptions": [
+     "Assumed one base for all three nights."
+    ],
+    "basecamps": [
+     {
+      "name": "Demachiyanagi",
+      "lat": 35.03,
+      "lng": 135.77,
+      "nights": 3,
+      "whyHere": "By the river delta, a train north to the hills and a walk to the old town.",
+      "lodgingStyle": "A small ryokan, about 140 EUR a night"
+     }
+    ],
+    "days": [
+     {
+      "day": 1,
+      "theme": "The river and the delta",
+      "morning": {
+       "title": "Kamo river at dawn",
+       "detail": "Walk north along the bank as the city wakes."
+      },
+      "afternoon": {
+       "title": "Shimogamo shrine",
+       "detail": "The forest in front of it turns first."
+      },
+      "evening": {
+       "title": "Demachi market",
+       "detail": "Small shops, rice crackers, a tea stall."
+      },
+      "meal": {
+       "title": "Udon near the station",
+       "detail": "A counter of six seats."
+      },
+      "backup": "Rain: the Museum of Kyoto.",
+      "budgetNote": "40 EUR"
+     },
+     {
+      "day": 2,
+      "theme": "Up into the hills",
+      "morning": {
+       "title": "Train to Kurama",
+       "detail": "The 7:10, before the tour buses."
+      },
+      "afternoon": {
+       "title": "Over the pass to Kibune",
+       "detail": "A short mountain walk through cedar."
+      },
+      "evening": {
+       "title": "Back by the evening train",
+       "detail": "Tired, in the best way."
+      },
+      "meal": {
+       "title": "Kibune river restaurant",
+       "detail": "Book for lunch rather than dinner."
+      },
+      "backup": "If the trail is shut, the Eizan line to Yase and the cable car.",
+      "budgetNote": "60 EUR"
+     },
+     {
+      "day": 3,
+      "theme": "The old town, early",
+      "morning": {
+       "title": "Higashiyama at 6:30",
+       "detail": "The lanes are empty for an hour."
+      },
+      "afternoon": {
+       "title": "Nanzen-ji aqueduct",
+       "detail": "Then leave before the crowds arrive."
+      },
+      "evening": {
+       "title": "Pack and go",
+       "detail": "Kyoto station by the afternoon."
+      },
+      "meal": {
+       "title": "Bento on the train",
+       "detail": "From the station basement."
+      },
+      "backup": "Crowded: walk the Philosopher's Path the other way.",
+      "budgetNote": "50 EUR"
+     }
+    ],
+    "bookNow": [
+     {
+      "item": "The ryokan in Demachiyanagi",
+      "whenToBook": "6 months ahead",
+      "note": "November fills first.",
+      "kind": "booking"
+     },
+     {
+      "item": "Lunch at Kibune",
+      "whenToBook": "1 month ahead",
+      "note": "Only a few riverside seats.",
+      "kind": "booking"
+     }
+    ],
+    "budget": {
+     "band": "moderate",
+     "perDay": "About 120 EUR a day, excluding flights",
+     "total": "About 600 EUR all in",
+     "breakdown": [
+      "Lodging - 420 EUR - three nights"
+     ]
+    },
+    "packing": [
+     "Shoes you can take off quickly",
+     "A light down jacket for early starts"
+    ],
+    "pacingNote": "Early mornings, short days.",
+    "learnings": [],
+    "constraints": {}
+   },
+   "createdAt": "2026-11-01T09:00:00.000Z",
+   "plannedAt": "2026-11-01T09:00:00.000Z",
+   "itineraryBuiltAt": "2026-11-01T09:00:00.000Z",
+   "photos": [],
+   "archivedAt": null,
+   "share": null
+  }
+ ],
+ "pastTrips": [
+  {
+   "id": "sample-past",
+   "destination": "Dingle, Ireland",
+   "when": "2025-09",
+   "days": 6,
+   "rating": 5,
+   "with": "solo",
+   "wouldReturn": "yes",
+   "loved": "The walk to the end of the peninsula in rain.",
+   "didntWork": "Two nights in Killarney first.",
+   "notes": "",
+   "plannedTripId": null,
+   "createdAt": "2026-11-01T09:00:00.000Z"
+  }
+ ],
+ "home": {
+  "name": "Edinburgh",
+  "lat": 55.95,
+  "lng": -3.19,
+  "at": "2026-11-01T09:00:00.000Z"
+ },
+ "pins": [
+  {
+   "id": "p1",
+   "name": "Lofoten",
+   "kind": "want",
+   "lat": 68.2,
+   "lng": 13.6,
+   "createdAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+   "id": "p2",
+   "name": "Isle of Harris",
+   "kind": "want",
+   "lat": 57.83,
+   "lng": -6.8,
+   "createdAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+   "id": "p3",
+   "name": "Hokkaido",
+   "kind": "want",
+   "lat": 43.06,
+   "lng": 141.35,
+   "createdAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+   "id": "p4",
+   "name": "Svalbard",
+   "kind": "want",
+   "lat": 78.22,
+   "lng": 15.65,
+   "createdAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+   "id": "p5",
+   "name": "Dingle",
+   "kind": "been",
+   "lat": 52.14,
+   "lng": -10.27,
+   "createdAt": "2026-11-01T09:00:00.000Z"
+  }
+ ],
+ "notes": {
+  "pin:p1": "Winter, for the light, not the summer crowds."
+ },
+ "experiences": {
+  "pin:p4": "See the sea ice"
+ },
+ "cache": {
+  "learnings": [
+   {
+    "text": "Prefers one base to moving every night.",
+    "source": "Dingle, Ireland",
+    "at": "2026-11-01T09:00:00.000Z"
+   },
+   {
+    "text": "Starts early; afternoons are for rest or writing.",
+    "source": "Suðuroy, Faroe Islands",
+    "at": "2026-11-01T09:00:00.000Z"
+   },
+   {
+    "text": "Rain is part of the trip, not a reason to change it.",
+    "source": "Suðuroy, Faroe Islands",
+    "at": "2026-11-01T09:00:00.000Z"
+   },
+   {
+    "text": "Avoids anywhere a tour bus goes at midday.",
+    "source": "Kyoto, Japan",
+    "at": "2026-11-01T09:00:00.000Z"
+   }
+  ],
+  "constraints": {
+   "travelStyle": "solo",
+   "pace": "slow"
+  },
+  "destinationsSeen": []
+ },
+ "geo": {
+  "past:sample-past": {
+   "lat": 52.14,
+   "lng": -10.27
+  },
+  "taste:0e4de564e6": {
+   "lat": 53.27,
+   "lng": -9.05
+  },
+  "taste:becf787aee": {
+   "lat": 43.06,
+   "lng": 141.35
+  }
+ }
+}
