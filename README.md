@@ -4,7 +4,7 @@ A trip advisor that starts from what you listen to, watch and read rather than f
 
 <p align="center"><img src="docs/feed.png" alt="The Feed screen: a Hokkaido recommendation card with its taste tags, best months, length and budget, plus Plan this trip, Pinned and Not for me buttons, shown in offline mode with sample taste data" width="520"></p>
 
-**[Instructions →](docs/INSTRUCTIONS.md)** · [System design](docs/SYSTEM-DESIGN.md) · [File structure](docs/FILE-STRUCTURE.md) · [Prompt log](docs/PROMPTS.md)
+**[Instructions →](docs/INSTRUCTIONS.md)** · [System design](docs/SYSTEM-DESIGN.md) · [File structure](docs/FILE-STRUCTURE.md)
 
 ## What it is
 

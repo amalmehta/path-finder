@@ -5,3 +5,9 @@ data/
 dist/
 .claude/
 build.json
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/path-finder.md
+/docs/PROMPTS.md
